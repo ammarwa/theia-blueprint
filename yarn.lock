@@ -3041,9 +3041,9 @@
   integrity sha512-wheIYdr4NYML61AjC8MKj/2jrR/kDQri/CIpVoZwldwhnIrD/j9jIU5bJ8yBKuB2VhpFV7Ab6G2XkBjv9r9Zzw==
 
 "@types/node@^16.11.26":
-  version "16.18.38"
-  resolved "https://registry.yarnpkg.com/@types/node/-/node-16.18.38.tgz#1dcdb6c54d02b323f621213745f2e44af30c73e6"
-  integrity sha512-6sfo1qTulpVbkxECP+AVrHV9OoJqhzCsfTNp5NIG+enM4HyM3HvZCO798WShIXBN0+QtDIcutJCjsVYnQP5rIQ==
+  version "16.18.36"
+  resolved "https://registry.yarnpkg.com/@types/node/-/node-16.18.36.tgz#0db5d7efc4760d36d0d1d22c85d1a53accd5dc27"
+  integrity sha512-8egDX8dE50XyXWH6C6PRCNkTP106DuUrvdrednFouDSmCi7IOvrqr0frznfZaHifHH/3aq/7a7v9N4wdXMqhBQ==
 
 "@types/normalize-package-data@^2.4.0":
   version "2.4.1"
@@ -6195,9 +6195,9 @@ electron-window@^0.8.0:
     is-electron-renderer "^2.0.0"
 
 electron@^23.2.4:
-  version "23.3.9"
-  resolved "https://registry.yarnpkg.com/electron/-/electron-23.3.9.tgz#5b322245f66bb729a9c2a8dd67462eead8fe2b46"
-  integrity sha512-dUhWG7Lljms0CfiifP/IVGHLTi8wmHpCOEO3Gyy/PhRyN0/nBsqg/0PnOD4BmM1GdeAFd/KjI/aeJhkdJxNagw==
+  version "23.3.7"
+  resolved "https://registry.yarnpkg.com/electron/-/electron-23.3.7.tgz#d97d1ff028da2a7796f0354317e535de33336c37"
+  integrity sha512-irr5yfZQP6dLjIbti+2n82tfBafHC3Ejw+B0EKVY/mSjpgTZ0fNZmfjaRjBl53Y5Mz98++CaeeNJlamcIlP9/w==
   dependencies:
     "@electron/get" "^2.0.0"
     "@types/node" "^16.11.26"
